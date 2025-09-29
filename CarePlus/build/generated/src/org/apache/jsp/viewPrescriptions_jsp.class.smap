@@ -1,0 +1,24 @@
+SMAP
+viewPrescriptions_jsp.java
+JSP
+*S JSP
+*F
++ 0 viewPrescriptions.jsp
+viewPrescriptions.jsp
+*L
+1,4:47
+6,7:52
+12,43:59
+55:102,3
+56,43:105
+99,12:149
+110,2:161
+112,3:163,3
+115:172
+116:173,3
+117,3:176
+120:179,3
+121,2:182
+123,8:185
+130,20:193
+*E
